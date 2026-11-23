@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-11-06T07:41:57Z",
+    "updated_at":  "2026-11-23T02:44:21Z",
     "plugins":  [
                     {
                         "id":  "app_launcher",
@@ -219,13 +219,13 @@
                     {
                         "id":  "screenshot",
                         "name":  "快捷截图",
-                        "description":  "桌面截图与区域录制：滚动长截图、标注、OCR 中文翻译、贴图、动画 WebP 与 GIF 导出",
+                        "description":  "SnowAir 风格全能桌面截图套件：区域截图与丰富标注、可自定义双色工具栏、滚动长截图、区域录屏实时标注、离线 OCR 与多引擎图片翻译、智能贴图、演示白板及拼图/PDF·PPT 合并",
                         "author":  "SideWeave",
                         "publisher":  "sideweave",
                         "type":  "native",
                         "repository":  "https://github.com/suzikuo/SideWeave-Plugins",
                         "verified":  true,
-                        "latest":  "0.3.13",
+                        "latest":  "0.4.0",
                         "capabilities":  [
                                              "filesystem.write",
                                              "shortcut.global",
@@ -235,14 +235,14 @@
                                          ],
                         "versions":  [
                                          {
-                                             "version":  "0.3.13",
+                                             "version":  "0.4.0",
                                              "key_id":  "main-2026-rotation-1",
                                              "release":  {
-                                                             "tag":  "plugin-screenshot-v0.3.13",
-                                                             "asset":  "screenshot-0.3.13.zip",
-                                                             "url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.3.13/screenshot-0.3.13.zip",
-                                                             "signature_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.3.13/screenshot-0.3.13.zip.minisig",
-                                                             "checksum_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.3.13/screenshot-0.3.13.zip.sha256"
+                                                             "tag":  "plugin-screenshot-v0.4.0",
+                                                             "asset":  "screenshot-0.4.0.zip",
+                                                             "url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.4.0/screenshot-0.4.0.zip",
+                                                             "signature_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.4.0/screenshot-0.4.0.zip.minisig",
+                                                             "checksum_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-screenshot-v0.4.0/screenshot-0.4.0.zip.sha256"
                                                          }
                                          }
                                      ]
