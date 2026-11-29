@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-11-23T05:40:04Z",
+    "updated_at":  "2026-11-29T05:09:38Z",
     "plugins":  [
                     {
                         "id":  "app_launcher",
@@ -250,31 +250,32 @@
                     {
                         "id":  "time",
                         "name":  "时钟",
-                        "description":  "时钟、闹钟、悬浮钟和番茄钟",
+                        "description":  "时钟、闹钟、抗锯齿悬浮钟、番茄钟与快捷倒计时",
                         "author":  "SideWeave",
                         "publisher":  "sideweave",
                         "type":  "native",
                         "repository":  "https://github.com/suzikuo/SideWeave-Plugins",
                         "verified":  true,
-                        "latest":  "1.0.23",
+                        "latest":  "1.1.0",
                         "capabilities":  [
                                              "storage",
                                              "window.create",
                                              "window.manage",
                                              "event.publish",
+                                             "notification.system",
                                              "notification.desktop",
                                              "notification.sidebar"
                                          ],
                         "versions":  [
                                          {
-                                             "version":  "1.0.23",
+                                             "version":  "1.1.0",
                                              "key_id":  "main-2026-rotation-1",
                                              "release":  {
-                                                             "tag":  "plugin-time-v1.0.23",
-                                                             "asset":  "time-1.0.23.zip",
-                                                             "url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.0.23/time-1.0.23.zip",
-                                                             "signature_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.0.23/time-1.0.23.zip.minisig",
-                                                             "checksum_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.0.23/time-1.0.23.zip.sha256"
+                                                             "tag":  "plugin-time-v1.1.0",
+                                                             "asset":  "time-1.1.0.zip",
+                                                             "url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.1.0/time-1.1.0.zip",
+                                                             "signature_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.1.0/time-1.1.0.zip.minisig",
+                                                             "checksum_url":  "https://github.com/suzikuo/SideWeave-Plugins/releases/download/plugin-time-v1.1.0/time-1.1.0.zip.sha256"
                                                          }
                                          }
                                      ]
